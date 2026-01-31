@@ -1,0 +1,146 @@
+
+:root {
+    --orange: #f28c28;
+    --light-bg: #f9f9f9;
+    --text-color: #222;
+    --border-color: #ddd;
+}
+
+body {
+    background: var(--light-bg);
+    color: var(--text-color);
+    font-family: "Inter", "Roboto", sans-serif;
+    padding-bottom: 70px;
+    /* space for bottom nav */
+}
+
+/* Top navbar (desktop only) */
+nav.navbar {
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* .navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: var(--orange) !important;
+} */
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar .nav-link.active {
+  color: #fff !important;
+  border-bottom: 2px solid #fff;
+}
+
+.navbar .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Bottom mobile nav */
+.bottom-nav {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .bottom-nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: #fff;
+        border-top: 1px solid var(--border-color);
+        z-index: 999;
+    }
+
+    .bottom-nav a {
+        text-decoration: none;
+        color: #666;
+        font-size: 0.85rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bottom-nav a.active,
+    .bottom-nav a:hover {
+        color: var(--orange) !important;
+    }
+}
+
+.section-padding {
+    padding-block: 1.5rem;
+}
+
+.card-summary {
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+}
+
+.card-summary .value {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.amount-income {
+    color: green;
+}
+
+.amount-expense {
+    color: red;
+}
+
+.tx-item {
+    border-bottom: 1px solid #eee;
+    padding: 0.5rem 0;
+}
+
+.floating-btn {
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+    z-index: 1000;
+    background: var(--orange);
+    border: none;
+    color: #fff;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    font-size: 1.8rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.text-primary {
+    color: var(--orange) !important;
+}
+
+.bg-primary {
+    background-color: var(--orange) !important;
+}
+
+.btn-primary {
+    background-color: var(--orange);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #d97706;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.transaction-item {
+    cursor: pointer;
+}
+
